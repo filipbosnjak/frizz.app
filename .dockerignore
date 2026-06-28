@@ -1,0 +1,32 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+
+# local data / sqlite
+*.db
+*.db-wal
+*.db-shm
+local*.db*
+data/
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# misc
+*.log
+npm-debug.log*
+*.tsbuildinfo
+.vscode
+.idea
+.DS_Store
+
+# agent/session artifacts
+.claude
+# test/dev tooling — not needed in the image
+scripts/
+e2e/
+playwright.config.*

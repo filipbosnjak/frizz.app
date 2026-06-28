@@ -1,0 +1,31 @@
+# Run the built app locally in Docker:
+#   cp .env.example .env   # fill in GOOGLE_CLIENT_ID + VITE_GOOGLE_CLIENT_ID
+#   docker compose up --build
+# Then open http://localhost:3000
+#
+# Values are read from .env. This runs in NODE_ENV=development on purpose so the
+# session cookie is NOT marked Secure (browsers don't send Secure cookies over
+# plain http://localhost). Railway runs the same image in production over HTTPS.
+
+services:
+  app:
+    build:
+      context: .
+      args:
+        VITE_GOOGLE_CLIENT_ID: ${VITE_GOOGLE_CLIENT_ID:-}
+    ports:
+      - '3000:3000'
+    environment:
+      NODE_ENV: development
+      PORT: '3000'
+      DB_PATH: /data/app.db
+      TZ: Europe/Zagreb
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      SESSION_JWT_SECRET: ${SESSION_JWT_SECRET:-dev-only-insecure-session-secret-change-me}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-filipo.bosnjak@gmail.com}
+    volumes:
+      - frizz-data:/data
+    restart: unless-stopped
+
+volumes:
+  frizz-data:

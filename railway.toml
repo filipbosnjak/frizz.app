@@ -1,0 +1,10 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# NODE_ENV=production is baked into the image (Dockerfile ENV); the app fails
+# closed for non-development (requires real secrets + an absolute DB_PATH).
+startCommand = "node dist/server.cjs"
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 10
