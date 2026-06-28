@@ -1,0 +1,182 @@
+{
+  "app": {
+    "name": "Frizz",
+    "tagline": "Book your barber in a few clicks."
+  },
+  "nav": {
+    "book": "Book",
+    "myAppointments": "My appointments",
+    "admin": "Requests",
+    "schedule": "Schedule",
+    "services": "Services",
+    "adminArea": "Admin"
+  },
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "create": "Create",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "today": "Today",
+    "none": "—",
+    "optional": "optional",
+    "signOut": "Sign out",
+    "from": "From",
+    "to": "To",
+    "note": "Note",
+    "reason": "Reason",
+    "min": "min",
+    "retry": "Try again",
+    "error": "Error"
+  },
+  "auth": {
+    "signInTitle": "Welcome to Frizz",
+    "signInSubtitle": "Sign in with Google to book an appointment.",
+    "continueWithGoogle": "Continue with Google",
+    "loadingGoogle": "Loading Google sign-in…",
+    "notConfigured": "Google sign-in isn’t configured yet (missing Client ID).",
+    "adminOnly": "This page is available to the administrator only.",
+    "signedInAs": "Signed in as"
+  },
+  "theme": {
+    "toggleLight": "Light theme",
+    "toggleDark": "Dark theme"
+  },
+  "language": {
+    "label": "Language",
+    "hr": "Croatian",
+    "en": "English"
+  },
+  "booking": {
+    "chooseService": "Choose a service",
+    "chooseServiceSub": "Pick a service, then a time that suits you.",
+    "chooseDate": "Choose a day",
+    "chooseTime": "Available times",
+    "moreDates": "More dates",
+    "noSlots": "No available times for the selected day.",
+    "noSlotsWeek": "No times published yet. Please check back later.",
+    "pickDayFirst": "Pick a day to see available times.",
+    "selected": "Selected",
+    "requestCta": "Request appointment",
+    "sending": "Sending…",
+    "duration": "Duration",
+    "price": "Price",
+    "notePlaceholder": "Note for the barber (optional)",
+    "requestSent": "Request sent!",
+    "requestSentDesc": "The barber will confirm your appointment. You can track its status under “My appointments”.",
+    "bookAnother": "Book another appointment",
+    "backToServices": "Back to services",
+    "summary": "{{service}} · {{duration}} · {{date}} at {{time}}"
+  },
+  "status": {
+    "pending": "Pending",
+    "approved": "Confirmed",
+    "declined": "Declined",
+    "cancelled": "Cancelled"
+  },
+  "me": {
+    "title": "My appointments",
+    "subtitle": "Your requests and confirmed appointments.",
+    "empty": "You don’t have any appointments yet.",
+    "emptyCta": "Book now",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "requestedOn": "Requested {{date}}",
+    "cancel": "Cancel appointment",
+    "cancelConfirmTitle": "Cancel appointment?",
+    "cancelConfirmDesc": "The appointment {{summary}} will be cancelled. This cannot be undone.",
+    "adminNote": "Barber’s message"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No new notifications.",
+    "markAllRead": "Mark all as read",
+    "msg": {
+      "booking_approved": "Your appointment was confirmed.",
+      "booking_declined": "Your appointment was declined.",
+      "booking_cancelled": "An appointment was cancelled.",
+      "booking_requested": "New appointment request."
+    },
+    "booking_approved": "Appointment {{summary}} was confirmed.",
+    "booking_declined": "Appointment {{summary}} was declined.",
+    "booking_cancelled": "Appointment {{summary}} was cancelled.",
+    "booking_requested": "New appointment request: {{summary}}."
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "pendingRequests": "Pending requests",
+    "pendingRequestsSub": "Review and confirm new appointment requests.",
+    "noPending": "No new requests. 🎉",
+    "approve": "Approve",
+    "decline": "Decline",
+    "declineTitle": "Decline request",
+    "declineReason": "Reason for declining (optional)",
+    "customer": "Customer",
+    "openSchedule": "Open schedule",
+    "requestedAt": "Requested {{date}}",
+    "schedule": {
+      "title": "Weekly schedule",
+      "subtitle": "Set availability, block off times and review bookings.",
+      "addAvailability": "Add availability",
+      "addBlock": "Block time",
+      "availability": "Available",
+      "blocked": "Unavailable",
+      "booked": "Booked",
+      "pending": "Pending",
+      "legend": "Legend",
+      "prevWeek": "Previous week",
+      "nextWeek": "Next week",
+      "thisWeek": "This week",
+      "day": "Day",
+      "start": "Start",
+      "end": "End",
+      "noItems": "Nothing scheduled for this week.",
+      "newAvailabilityTitle": "New availability",
+      "newAvailabilityDesc": "Mark when you work. Customers can book within this window.",
+      "newBlockTitle": "Block time",
+      "newBlockDesc": "Mark time as unavailable (break, errand…).",
+      "endAfterStart": "End must be after start.",
+      "pastTime": "That time is in the past.",
+      "deleteAvailability": "Delete availability",
+      "deleteBlock": "Remove block"
+    },
+    "services": {
+      "title": "Services",
+      "subtitle": "Manage services, durations and prices.",
+      "add": "New service",
+      "edit": "Edit service",
+      "nameHr": "Name (HR)",
+      "nameEn": "Name (EN)",
+      "descHr": "Description (HR)",
+      "descEn": "Description (EN)",
+      "duration": "Duration (min)",
+      "price": "Price (EUR)",
+      "active": "Active",
+      "sortOrder": "Sort order",
+      "empty": "No services yet. Add the first one.",
+      "inactiveBadge": "Inactive",
+      "deleteTitle": "Delete service?",
+      "deleteDesc": "The service “{{name}}” will be deactivated. Existing bookings are preserved."
+    }
+  },
+  "toast": {
+    "saved": "Saved",
+    "deleted": "Deleted",
+    "created": "Created",
+    "approved": "Appointment confirmed",
+    "declined": "Appointment declined",
+    "cancelled": "Appointment cancelled",
+    "error": "Something went wrong"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "notFound": "Page not found.",
+    "goHome": "Home"
+  }
+}

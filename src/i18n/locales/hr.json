@@ -1,0 +1,182 @@
+{
+  "app": {
+    "name": "Frizz",
+    "tagline": "Naruči se kod frizera u par klikova."
+  },
+  "nav": {
+    "book": "Naruči se",
+    "myAppointments": "Moji termini",
+    "admin": "Zahtjevi",
+    "schedule": "Raspored",
+    "services": "Usluge",
+    "adminArea": "Admin"
+  },
+  "common": {
+    "loading": "Učitavanje…",
+    "save": "Spremi",
+    "saving": "Spremam…",
+    "cancel": "Odustani",
+    "delete": "Obriši",
+    "edit": "Uredi",
+    "add": "Dodaj",
+    "create": "Kreiraj",
+    "close": "Zatvori",
+    "confirm": "Potvrdi",
+    "back": "Natrag",
+    "today": "Danas",
+    "none": "—",
+    "optional": "neobavezno",
+    "signOut": "Odjava",
+    "from": "Od",
+    "to": "Do",
+    "note": "Napomena",
+    "reason": "Razlog",
+    "min": "min",
+    "retry": "Pokušaj ponovno",
+    "error": "Greška"
+  },
+  "auth": {
+    "signInTitle": "Dobrodošli u Frizz",
+    "signInSubtitle": "Prijavi se Google računom kako bi rezervirao termin.",
+    "continueWithGoogle": "Nastavi s Google računom",
+    "loadingGoogle": "Učitavanje Google prijave…",
+    "notConfigured": "Google prijava još nije konfigurirana (nedostaje Client ID).",
+    "adminOnly": "Ova stranica je dostupna samo administratoru.",
+    "signedInAs": "Prijavljen kao"
+  },
+  "theme": {
+    "toggleLight": "Svijetla tema",
+    "toggleDark": "Tamna tema"
+  },
+  "language": {
+    "label": "Jezik",
+    "hr": "Hrvatski",
+    "en": "Engleski"
+  },
+  "booking": {
+    "chooseService": "Odaberi uslugu",
+    "chooseServiceSub": "Odaberi uslugu pa termin koji ti odgovara.",
+    "chooseDate": "Odaberi dan",
+    "chooseTime": "Slobodni termini",
+    "moreDates": "Više datuma",
+    "noSlots": "Nema slobodnih termina za odabrani dan.",
+    "noSlotsWeek": "Trenutno nema objavljenih termina. Pokušaj kasnije.",
+    "pickDayFirst": "Odaberi dan da vidiš slobodne termine.",
+    "selected": "Odabrano",
+    "requestCta": "Pošalji zahtjev za termin",
+    "sending": "Šaljem…",
+    "duration": "Trajanje",
+    "price": "Cijena",
+    "notePlaceholder": "Napomena za frizera (neobavezno)",
+    "requestSent": "Zahtjev poslan!",
+    "requestSentDesc": "Frizer će potvrditi tvoj termin. Status vidiš pod „Moji termini”.",
+    "bookAnother": "Naruči još jedan termin",
+    "backToServices": "Natrag na usluge",
+    "summary": "{{service}} · {{duration}} · {{date}} u {{time}}"
+  },
+  "status": {
+    "pending": "Na čekanju",
+    "approved": "Potvrđeno",
+    "declined": "Odbijeno",
+    "cancelled": "Otkazano"
+  },
+  "me": {
+    "title": "Moji termini",
+    "subtitle": "Pregled tvojih zahtjeva i potvrđenih termina.",
+    "empty": "Još nemaš nijedan termin.",
+    "emptyCta": "Naruči se",
+    "upcoming": "Nadolazeći",
+    "past": "Prošli",
+    "requestedOn": "Zatraženo {{date}}",
+    "cancel": "Otkaži termin",
+    "cancelConfirmTitle": "Otkazati termin?",
+    "cancelConfirmDesc": "Termin {{summary}} će biti otkazan. Ova radnja se ne može poništiti.",
+    "adminNote": "Poruka frizera"
+  },
+  "notifications": {
+    "title": "Obavijesti",
+    "empty": "Nemaš novih obavijesti.",
+    "markAllRead": "Označi sve pročitano",
+    "msg": {
+      "booking_approved": "Tvoj termin je potvrđen.",
+      "booking_declined": "Tvoj termin je odbijen.",
+      "booking_cancelled": "Termin je otkazan.",
+      "booking_requested": "Novi zahtjev za termin."
+    },
+    "booking_approved": "Termin {{summary}} je potvrđen.",
+    "booking_declined": "Termin {{summary}} je odbijen.",
+    "booking_cancelled": "Termin {{summary}} je otkazan.",
+    "booking_requested": "Novi zahtjev za termin: {{summary}}."
+  },
+  "admin": {
+    "dashboard": "Nadzorna ploča",
+    "pendingRequests": "Zahtjevi na čekanju",
+    "pendingRequestsSub": "Pregledaj i potvrdi nove zahtjeve za termin.",
+    "noPending": "Nema novih zahtjeva. 🎉",
+    "approve": "Potvrdi",
+    "decline": "Odbij",
+    "declineTitle": "Odbij zahtjev",
+    "declineReason": "Razlog odbijanja (neobavezno)",
+    "customer": "Mušterija",
+    "openSchedule": "Otvori raspored",
+    "requestedAt": "Zatraženo {{date}}",
+    "schedule": {
+      "title": "Tjedni raspored",
+      "subtitle": "Postavi dostupnost, blokiraj termine i pregledaj rezervacije.",
+      "addAvailability": "Dodaj dostupnost",
+      "addBlock": "Blokiraj termin",
+      "availability": "Dostupno",
+      "blocked": "Nedostupno",
+      "booked": "Rezervirano",
+      "pending": "Na čekanju",
+      "legend": "Legenda",
+      "prevWeek": "Prošli tjedan",
+      "nextWeek": "Sljedeći tjedan",
+      "thisWeek": "Ovaj tjedan",
+      "day": "Dan",
+      "start": "Početak",
+      "end": "Kraj",
+      "noItems": "Nema unosa za ovaj tjedan.",
+      "newAvailabilityTitle": "Nova dostupnost",
+      "newAvailabilityDesc": "Označi kada radiš. Mušterije će moći rezervirati unutar ovog intervala.",
+      "newBlockTitle": "Blokiraj termin",
+      "newBlockDesc": "Označi vrijeme kao nedostupno (pauza, obaveza…).",
+      "endAfterStart": "Kraj mora biti nakon početka.",
+      "pastTime": "To vrijeme je u prošlosti.",
+      "deleteAvailability": "Obriši dostupnost",
+      "deleteBlock": "Ukloni blokadu"
+    },
+    "services": {
+      "title": "Usluge",
+      "subtitle": "Upravljaj uslugama, trajanjem i cijenama.",
+      "add": "Nova usluga",
+      "edit": "Uredi uslugu",
+      "nameHr": "Naziv (HR)",
+      "nameEn": "Naziv (EN)",
+      "descHr": "Opis (HR)",
+      "descEn": "Opis (EN)",
+      "duration": "Trajanje (min)",
+      "price": "Cijena (EUR)",
+      "active": "Aktivna",
+      "sortOrder": "Redoslijed",
+      "empty": "Još nema usluga. Dodaj prvu.",
+      "inactiveBadge": "Neaktivna",
+      "deleteTitle": "Obrisati uslugu?",
+      "deleteDesc": "Usluga „{{name}}” će biti deaktivirana. Postojeće rezervacije ostaju sačuvane."
+    }
+  },
+  "toast": {
+    "saved": "Spremljeno",
+    "deleted": "Obrisano",
+    "created": "Kreirano",
+    "approved": "Termin potvrđen",
+    "declined": "Termin odbijen",
+    "cancelled": "Termin otkazan",
+    "error": "Nešto je pošlo po zlu"
+  },
+  "errors": {
+    "generic": "Došlo je do greške. Pokušaj ponovno.",
+    "notFound": "Stranica nije pronađena.",
+    "goHome": "Početna"
+  }
+}
