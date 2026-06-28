@@ -1,0 +1,42 @@
+node_modules
+dist
+dist-ssr
+
+# local data / sqlite
+*.db
+*.db-wal
+*.db-shm
+data/
+local.db*
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / os
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.tsbuildinfo
+
+# tanstack router / start cache
+.tanstack/
+
+# playwright e2e artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# local tooling state
+.claude/
+
+# tanstack router generated tree is committed for type-safety in CI builds,
+# but keep the option to ignore if you prefer regen-on-build:
+# src/routeTree.gen.ts

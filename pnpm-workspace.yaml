@@ -1,0 +1,13 @@
+# pnpm settings. Allow these native deps' install/build scripts to run
+# (pnpm blocks dependency build scripts by default).
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  # Playwright's install script downloads the browser binaries used by the E2E test.
+  playwright: true
+  '@playwright/test': true
+  # testcontainers transitive deps (ssh2/dockerode); only needed for remote Docker
+  # over SSH — we use the local Docker socket, so their build scripts are skipped.
+  cpu-features: false
+  protobufjs: false
+  ssh2: false
